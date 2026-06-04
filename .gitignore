@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+source/generated/_*.png
+# large media -> uploaded as a GitHub Release asset, not tracked in git
+*.mov
